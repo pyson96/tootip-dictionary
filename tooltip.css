@@ -1,0 +1,53 @@
+#sentence-translate-tooltip {
+  position: absolute;
+  display: none;
+  width: min(420px, calc(100vw - 16px));
+  padding: 0;
+  background: rgba(20, 20, 24, 0.98);
+  color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  z-index: 2147483647;
+  font-size: 13px;
+  line-height: 1.55;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+#sentence-translate-tooltip .stt-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#sentence-translate-tooltip .stt-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+#sentence-translate-tooltip .stt-text {
+  padding: 10px 12px 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+#sentence-translate-tooltip button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  padding: 0 2px;
+}
+
+#sentence-translate-tooltip button:hover {
+  color: #ffffff;
+}
